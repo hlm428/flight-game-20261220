@@ -1,8 +1,12 @@
 # ASHFALL SCOOP
 
+[![make.fun · best-flight-game-20261220-1200](https://make.fun/badge/best-flight-game-20261220-1200.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261220-1200/hlm428/flight-game-20261220/rank.svg)](https://make.fun/bounty/best-flight-game-20261220-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261220-1200/hlm428/flight-game-20261220/reward.svg)](https://make.fun/bounty/best-flight-game-20261220-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261220-1200)
+
 ![Offline HTML5 Canvas](https://img.shields.io/badge/runtime-Offline_HTML5_Canvas-0d7cc4) ![Zero Dependencies](https://img.shields.io/badge/deps-Zero_External_Requests-2e6f46) ![Controls](https://img.shields.io/badge/input-Keyboard_%2B_Mouse_%2B_Touch-ff961c) ![Bounty](https://img.shields.io/badge/make.fun-best--flight--game--20261220--1200-dc2b22)
 
-**Bounty:** https://make.fun/c/best-flight-game-20261220-1200
+**Bounty:** https://make.fun/bounty/best-flight-game-20261220-1200
 
 An offline chase-view amphibious water-bomber flight game built in Canvas 2D pseudo-3D with zero external requests and procedural WebAudio.
 
