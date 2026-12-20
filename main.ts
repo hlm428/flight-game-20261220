@@ -1,3 +1,28 @@
+// ============================================================================
+// ASHFALL SCOOP — Submission Packager
+// ============================================================================
+// ASHFALL SCOOP is a chase-view amphibious water-bomber flight game built as
+// zero-dependency static HTML and ES modules under `game/`. Players pilot an
+// aerial firefighting aircraft—skimming water to scoop a load and dropping it
+// across active wildfire zones—with a 60 Hz fixed-timestep simulation, full
+// keyboard/mouse/touch controls, synthesized audio, and deterministic preview
+// modes (`?shot=cover|scoop|release|phone`) for capturing screenshots.
+//
+// Packaging (`node main.ts`):
+// This script packages the submission for grading by recursively copying
+// `game/` and `screenshots/` from this directory into `/output` (or into
+// `MAKEFUN_OUTPUT_DIR` when set for local checks). It then invokes the
+// vendored `buildDossier` helper to enforce the scorer's limits on file count,
+// total size, path length, and screenshot count/format/size, writing the final
+// manifest to `/output/dossier.json`. If any check fails, it prints every
+// violation to stderr and exits with code 1.
+//
+// Local development & verification:
+// - Play locally: run `node serve.ts` (accepts `--port <port>`, default 8080)
+//   and visit http://localhost:8080 in your browser.
+// - Test packaging: `mkdir -p /tmp/outcheck && MAKEFUN_OUTPUT_DIR=/tmp/outcheck node main.ts`
+// ============================================================================
+
 // A working best-game-01 entry (Node 22, standard library only): the game is this directory's
 // game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
 // modules, no library and no network request), and the program hands it in. It copies game/ and
